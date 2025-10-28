@@ -41,3 +41,35 @@ AI Assistant → MCP Server → D-Bus System Services
 ## License
 
 MIT
+
+## Chat Interface
+
+The MCP server includes a web-based chat interface for AI assistants:
+
+```bash
+# Start chat server
+dbus-mcp-chat
+
+# Open browser to http://localhost:8080
+```
+
+## Web Server
+
+Start the full web UI:
+
+```bash
+# Start web server
+dbus-mcp-web
+
+# Access at http://localhost:8080
+```
+
+## Binaries
+
+The project builds multiple binaries:
+
+- `dbus-mcp` - Main MCP server
+- `dbus-orchestrator` - Agent orchestrator
+- `dbus-agent-executor` - Secure command executor agent
+- `dbus-mcp-chat` - Chat interface server
+- `dbus-mcp-web` - Full web UI server
