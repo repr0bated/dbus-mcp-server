@@ -32,3 +32,11 @@ path = "src/mcp/orchestrator.rs"
 [[bin]]
 name = "dbus-agent-executor"
 path = "src/mcp/agents/executor.rs"
+
+[[bin]]
+name = "dbus-mcp-chat"
+path = "src/mcp/chat_main.rs"
+
+[[bin]]
+name = "dbus-mcp-web"
+path = "src/mcp/web_main.rs"
